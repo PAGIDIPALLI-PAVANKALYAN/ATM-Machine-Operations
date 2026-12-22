@@ -48,39 +48,7 @@ This project demonstrates Python programming concepts such as functions, conditi
 - **Programming Language:** Python
 - **Concepts:** Functions, Variables, Global Variables, Conditional Statements, While Loops, Break, Return Statements, Input Validation and Arithmetic Operations.
 
-## 📂 Project Structure
 
-```text
-ATM-Machine-Operations/
-│
-├── ATM_Operations.py
-│
-└── README.md
-```
-
-## 🚀 How to Run the Project
-
-**Step 1:** Clone the repository.
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-**Step 2:** Open the project folder.
-
-```bash
-cd ATM-Machine-Operations
-```
-
-**Step 3:** Run the Python program.
-
-```bash
-python ATM_Operations.py
-```
-
-**Step 4:** Select an option from the main menu.
-
-```text
 ====== WELCOME TO ATM ======
 
 1. Existing User
